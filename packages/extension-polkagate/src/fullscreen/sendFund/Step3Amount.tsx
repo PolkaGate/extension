@@ -13,7 +13,7 @@ import { useParams } from 'react-router-dom';
 import { getValue } from '@polkadot/extension-polkagate/src/popup/account/util';
 import { amountToHuman, amountToMachine } from '@polkadot/extension-polkagate/src/util';
 import resolveLogoInfo from '@polkadot/extension-polkagate/src/util/logo/resolveLogoInfo';
-import { BN, noop } from '@polkadot/util';
+import { noop } from '@polkadot/util';
 
 import { ActionButton, DisplayBalance, Logo, Motion, MyTextField } from '../../components';
 import { useAccountAssets, useChainInfo, useTranslation } from '../../hooks';
@@ -45,7 +45,7 @@ export default function Step3Amount({ inputs, isContract, setInputs }: Props): R
   const logoInfo = useMemo(() => resolveLogoInfo(genesisHash, assetToTransfer?.token), [assetToTransfer?.token, genesisHash]);
   const amountAsBN = useMemo(() => decimal ? amountToMachine(amount, decimal) : undefined, [amount, decimal]);
 
-  const warningMessage = useWarningMessage(assetId, amountAsBN, assetToTransfer, decimal, inputs?.transferType ?? 'Normal', new BN(inputs?.fee?.originFee?.fee || 0));
+  const warningMessage = useWarningMessage(amountAsBN, assetToTransfer, decimal, inputs?.transferType ?? 'Normal', inputs?.fee?.originFee);
   const amountShortcutButtonStyle = useMemo(() => ({
     '&:hover': {
       backgroundColor: isDark ? undefined : '#E9DDFB',
