@@ -1012,5 +1012,6 @@
   "Staking and portfolio management for the Bittensor (TAO) network": "",
   "Get test tokens for Polkadot, Kusama, and their testnets": "",
   "Bounties management and tracking for Polkadot & Kusama governance": "",
-  "AMM-based DeFi protocol on Kusama for swaps and liquidity provision": ""
+  "AMM-based DeFi protocol on Kusama for swaps and liquidity provision": "",
+  "{{chainName}} referendum #{{referendumIndex}} was updated": ""
 }

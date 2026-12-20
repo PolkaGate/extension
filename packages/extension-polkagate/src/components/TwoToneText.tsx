@@ -11,7 +11,7 @@ interface Props {
   backgroundColor?: string;
 }
 
-function TwoToneText({ backgroundColor, color = '#BEAAD8', style = {}, text, textPartInColor = '' }: Props): React.ReactElement {
+function TwoToneText({ backgroundColor, color = '#BEAAD8', style = {}, text = '', textPartInColor = '' }: Props): React.ReactElement {
   if (!textPartInColor) {
     return <span style={{ ...style }}>{text}</span>;
   }
