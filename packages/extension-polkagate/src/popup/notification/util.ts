@@ -371,7 +371,9 @@ export function getNotificationDescription(item: NotificationMessageType, t: TFu
       };
 
       return {
-        text: statusMap[status],
+        text: Object.prototype.hasOwnProperty.call(statusMap, status)
+          ? statusMap[status]
+          : t('{{chainName}} referendum #{{referendumIndex}} was updated', { replace: { chainName, referendumIndex } }),
         textInColor: `#${referendumIndex}`
       };
     }
