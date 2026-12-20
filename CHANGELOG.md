@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.19.1](https://github.com/polkagate/extension/compare/v2.19.0...v2.19.1) (2026-12-20)
+
+
+### Bug Fixes
+
+* handle unknown notification statuses ([#2198](https://github.com/polkagate/extension/issues/2198)) ([a9e6747](https://github.com/polkagate/extension/commit/a9e67474f627b6a1753dbec169184015c36b7189))
+
 # [2.19.0](https://github.com/polkagate/extension/compare/v2.18.0...v2.19.0) (2026-10-22)
 
 
